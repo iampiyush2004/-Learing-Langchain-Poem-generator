@@ -1,0 +1,7 @@
+streamlit
+google-generativeai
+python-dotenv
+fastapi
+uvicorn
+langserve
+langchain-google-genai
